@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Pytest
+.cache/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# Pyre
+.pyre/
+
+# Logs
+*.log
+*.txt
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Anaconda environments
+*.conda
+*.env
+*.lock
+
+# Local configuration
+config.yaml
+*.local
+
+# Ignore data files
+data/
+*.csv
+*.json
+*.db
+*.sqlite3
